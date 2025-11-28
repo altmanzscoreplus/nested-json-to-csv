@@ -1,0 +1,10 @@
+{
+  "user": {
+    "name": "John",
+    "age": 30,
+    "contacts": [
+      { "type": "phone", "value": "123" },
+      { "type": "email", "value": "john@example.com" }
+    ]
+  }
+}
